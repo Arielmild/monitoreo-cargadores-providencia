@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generado_utc": "2026-11-28T03:14:23.435054+00:00",
-  "generado_chile": "2026-11-28T00:14:23.435054-03:00",
-  "cerrado_hasta": "2026-11-27",
+  "generado_utc": "2026-11-29T03:13:56.208657+00:00",
+  "generado_chile": "2026-11-29T00:13:56.208657-03:00",
+  "cerrado_hasta": "2026-11-28",
   "zona_horaria": "America/Santiago",
   "filas_por_tabla": {
     "dondecargo_estaciones": 77,
-    "dondecargo_historial_conectores": 1155327,
-    "dondecargo_historial_estaciones": 756668,
+    "dondecargo_historial_conectores": 1189193,
+    "dondecargo_historial_estaciones": 778767,
     "ministerio_estaciones": 50,
-    "ministerio_historial_conectores": 2489976
+    "ministerio_historial_conectores": 2536088
   },
   "filas_nuevas": {
-    "dondecargo_historial_estaciones": 20790,
-    "dondecargo_historial_conectores": 31860,
-    "ministerio_historial_conectores": 42444
+    "dondecargo_historial_estaciones": 22099,
+    "dondecargo_historial_conectores": 33866,
+    "ministerio_historial_conectores": 46112
   },
-  "archivos": 107,
+  "archivos": 110,
   "nota_catalogos": "Catálogos actuales al exportar; los historiales contienen solo días cerrados"
 }
