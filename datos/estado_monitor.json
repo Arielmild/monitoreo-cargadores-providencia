@@ -1,7 +1,7 @@
 {
-  "observed_at": "2026-11-30T01:09:08.864399+00:00",
-  "consulta_iniciada_utc": "2026-11-30T01:09:06.003339+00:00",
-  "duracion_consulta_segundos": 2.861,
+  "observed_at": "2026-11-30T01:14:47.943714+00:00",
+  "consulta_iniciada_utc": "2026-11-30T01:14:44.954748+00:00",
+  "duracion_consulta_segundos": 2.989,
   "estaciones": 77,
   "conectores": 118,
   "conectores_consultados_total": 2394,
@@ -18,10 +18,10 @@
   },
   "estados_conectores": {
     "OUTOFSERVICE": 11,
-    "AVAILABLE": 75,
+    "AVAILABLE": 76,
     "UNKNOWN": 7,
     "OCCUPIED": 3,
-    "CHARGING": 12,
+    "CHARGING": 11,
     "PAUSED": 1,
     "UNAVAILABLE": 2,
     "FAULTED": 7
