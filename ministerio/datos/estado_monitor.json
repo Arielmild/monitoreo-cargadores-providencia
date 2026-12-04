@@ -1,7 +1,7 @@
 {
   "fuente": "https://cargadorespublicos.cl/api/data",
-  "observed_at": "2026-12-04T05:32:13+00:00",
-  "observed_at_cl": "2026-12-04T02:32:13-03:00",
+  "observed_at": "2026-12-04T05:36:20+00:00",
+  "observed_at_cl": "2026-12-04T02:36:20-03:00",
   "ubicaciones_consultadas": 691,
   "estaciones": 50,
   "conectores": 131,
