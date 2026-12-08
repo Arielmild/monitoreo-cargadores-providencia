@@ -1,7 +1,7 @@
 {
-  "observed_at": "2026-12-07T23:59:16.576252+00:00",
-  "consulta_iniciada_utc": "2026-12-07T23:59:14.102562+00:00",
-  "duracion_consulta_segundos": 2.474,
+  "observed_at": "2026-12-08T00:09:27.685691+00:00",
+  "consulta_iniciada_utc": "2026-12-08T00:09:24.918250+00:00",
+  "duracion_consulta_segundos": 2.767,
   "estaciones": 77,
   "conectores": 118,
   "conectores_consultados_total": 2390,
@@ -23,7 +23,8 @@
     "OCCUPIED": 3,
     "UNAVAILABLE": 2,
     "FAULTED": 11,
-    "CHARGING": 7
+    "CHARGING": 6,
+    "PREPARING": 1
   },
   "estaciones_sin_conectores_vinculados": [],
   "fuente": "https://dondecargo.cl/",
