@@ -1,7 +1,7 @@
 {
-  "observed_at": "2026-12-12T11:24:15.726711+00:00",
-  "consulta_iniciada_utc": "2026-12-12T11:24:12.747371+00:00",
-  "duracion_consulta_segundos": 2.979,
+  "observed_at": "2026-12-12T11:29:16.378944+00:00",
+  "consulta_iniciada_utc": "2026-12-12T11:29:13.917780+00:00",
+  "duracion_consulta_segundos": 2.461,
   "estaciones": 77,
   "conectores": 118,
   "conectores_consultados_total": 2393,
