@@ -1,7 +1,7 @@
 {
   "fuente": "https://cargadorespublicos.cl/api/data",
-  "observed_at": "2026-12-12T00:40:23+00:00",
-  "observed_at_cl": "2026-12-11T21:40:23-03:00",
+  "observed_at": "2026-12-12T00:45:04+00:00",
+  "observed_at_cl": "2026-12-11T21:45:04-03:00",
   "ubicaciones_consultadas": 696,
   "estaciones": 50,
   "conectores": 131,
@@ -17,8 +17,8 @@
   "estados": {
     "FUERA_DE_LINEA": 76,
     "NO_DISPONIBLE": 14,
-    "DISPONIBLE": 30,
-    "OCUPADO": 11
+    "DISPONIBLE": 31,
+    "OCUPADO": 10
   },
   "solo_providencia": false,
   "limites_consulta": {
